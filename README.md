@@ -3,6 +3,8 @@
 Sistema web para controlar la entrada y salida de los docentes de un colegio.
 Lo desarrollé como proyecto de tesis y hoy funciona en la nube (Vercel + PostgreSQL).
 
+**En línea:** https://asistencia-docente-nube.vercel.app (entrar pide una cuenta del colegio).
+
 La idea es simple: el administrador abre el QR de la docente, ella lo escanea con **su propio celular**,
 elige Entrada o Salida y confirma con su PIN. No hace falta instalar nada ni comprar lectores.
 
