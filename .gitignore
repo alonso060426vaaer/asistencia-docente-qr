@@ -1,0 +1,6 @@
+.vercel
+.env
+.env.*
+*.sqlite
+*.log
+__pycache__/
